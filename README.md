@@ -31,10 +31,10 @@ python -m streamlit run app.py
 ## Project Screenshots
 
 ### Text Review
-![Text Review](screenshots/text_review.png)
+![Text Review](text_review.png)
 
 ### Audio Review
-![Audio Review](screenshots/audio_review.png)
+![Audio Review](audio_review.png)
 
 ## Sample Data
 The sample audio was generated using macOS
